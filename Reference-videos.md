@@ -18,9 +18,9 @@ Mechanical/Electrical Components:
 14.Micro switches
 15.Infrared proximity sensor
 16.12V power supply with at least 2 amps
-17.Buck converter
+17.Arduino
 18.DS04
-19.Arduino
+19.Buck converter
 20.Internal pull-up resistors
 21.Jump wires
 22.LED strips
