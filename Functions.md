@@ -11,3 +11,4 @@
 | 9 | It should check the coin |
 | 10 | It should display prices of product | 
 | 11 | It should display the quantity |
+| 12 | Display the product |
