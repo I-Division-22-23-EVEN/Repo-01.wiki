@@ -6,3 +6,7 @@
 | 4 | It should check the availability of items |
 | 5 | It should hold the items to vend |
 | 6 | It should accept only coins |
+| 7 | It should sense the items |
+| 8 | It should sense the coins |
+| 9 | It should check the coin |
+| 10 | It should display prices of product | 
