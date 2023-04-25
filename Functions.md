@@ -12,3 +12,5 @@
 | 10 | It should display prices of product | 
 | 11 | It should display the quantity |
 | 12 | Display the product |
+| 13 | Scan and read coin |
+| 14 | Stop after dispensing required quantity | 
