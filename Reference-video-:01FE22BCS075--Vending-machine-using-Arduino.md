@@ -1,6 +1,0 @@
-URL: https://youtu.be/C7CYOOfb10s
-
-Summary: This is a very easy and not so time consuming method of making a vending machine on our own. It doesn't need much of time and resources. It is simple and durable vending machine that one can make. The resources which are needed for making this DIY vending machine is a large cardboard, Arduino , some connecting wires, a laptop to run the simple code and some paint as to give it a finishing touch up according to the client. 
-         Firstly we have to cut the cardboards as we need according to what is shown in the video itself and keep all the material ready. Then we have to go for the Arduino part which is the most crucial, time consuming, and complicated part. Here we need to make many connections according to what is shown in the video. We have to see the connections properly and do accordingly. Then comes the second complicated part of the project that is coding part which has to be done perfectly in order to make the machine work properly and systematically. Then comes all the connections to the cardboard. Everything should be managed and accordingly fitted in their places.
-         This is show a easy vending machine can be made by less resources and less time. 
-         Thank you.   
