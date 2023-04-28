@@ -1,5 +1,3 @@
-VISHWANATH BANTANUR
-USN: 01FE22BEC150
 
 URL: https://youtu.be/BHQBsswUeT0
 
