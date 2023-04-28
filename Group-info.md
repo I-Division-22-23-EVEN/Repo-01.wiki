@@ -4,4 +4,4 @@
 2|Vishwanath Bantanur|929|
 3|Vivan Kallyan|945|
 4|Vaishnavi Karikatti|969|
-5|Mohammed Afzal Khan Patahan|970|
+5|Mohammed Afzal Khan Pathan|970|
