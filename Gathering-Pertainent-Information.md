@@ -17,3 +17,10 @@ VARSHA SANGOLLI
 URL: https://youtu.be/C7CYOOfb10s
 
 Summary: This is a very easy and not so time consuming method of making a vending machine on our own. It doesn't need much of time and resources. It is simple and durable vending machine that one can make. The resources which are needed for making this DIY vending machine is a large cardboard, Arduino , some connecting wires, a laptop to run the simple code and some paint as to give it a finishing touch up according to the client. Firstly we have to cut the cardboards as we need according to what is shown in the video itself and keep all the material ready. Then we have to go for the Arduino part which is the most crucial, time consuming, and complicated part. Here we need to make many connections according to what is shown in the video. We have to see the connections properly and do accordingly. Then comes the second complicated part of the project that is coding part which has to be done perfectly in order to make the machine work properly and systematically. Then comes all the connections to the cardboard. Everything should be managed and accordingly fitted in their places. This is show a easy vending machine can be made by less resources and less time. Thank you.
+
+
+
+Mohammed Afzal Khan Pathan
+[Vending Machine](https://youtu.be/bBb0YHlF7Fc)
+
+Summary: Firstly, A vending machine is a self-service machine that dispenses a variety of products, such as snacks, drinks, or small items, after payment is made. So ,in this video the vending machine is made from cardboards, acrylic sheet , rubber bands, tooth peaks and other things. They then design the cardboards in the shapes and use them to make a box where they make a hole in a small cardboard where just the 10 rupees coin can fit and not the other coins and they  build the mechanism for pressing the button and the object or chocolate as shown in video, after putting the coin we then then press the button and we get the chocolate. From this video we can actually make a simple vending machine which is cost effective , saves time and there is a less usage of resources. 
