@@ -20,7 +20,7 @@ Summary: This is a very easy and not so time consuming method of making a vendin
 
 
 
-Mohammed Afzal Khan Pathan
+Mohammed Afzal Khan Pathan : 
 [Vending Machine](https://youtu.be/bBb0YHlF7Fc)
 
 Summary: Firstly, A vending machine is a self-service machine that dispenses a variety of products, such as snacks, drinks, or small items, after payment is made. So ,in this video the vending machine is made from cardboards, acrylic sheet , rubber bands, tooth peaks and other things. They then design the cardboards in the shapes and use them to make a box where they make a hole in a small cardboard where just the 10 rupees coin can fit and not the other coins and they  build the mechanism for pressing the button and the object or chocolate as shown in video, after putting the coin we then then press the button and we get the chocolate. From this video we can actually make a simple vending machine which is cost effective , saves time and there is a less usage of resources. 
