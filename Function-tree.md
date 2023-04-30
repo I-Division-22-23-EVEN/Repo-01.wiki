@@ -14,4 +14,8 @@ C-->J(Dispense items);
 D-->K(Accept money);
 D-->L(Store money);
 N-->O(Coins);
-N-->P(Items);
+
+
+
+
+
