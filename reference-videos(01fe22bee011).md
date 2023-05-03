@@ -1,3 +1,0 @@
-[vending machine](https://www.youtube.com/watch?v=VHj58T4UYEo&pp=ygU7Y2hvY29sYXRlIHZlbmRpbmcgbWFjaGluZSB1c2luZyBhcmR1aW5vIHByZXBhcmF0aW9uIHByb2Nlc3M%3D)
-
-summary: This automatic chocolate vending machine offer variety of product as well as many different types of payment option. In the recent time of digital is increasing day by day due to their accuracy and feasibility. Due to time saving feature people can use vending machine in busy area like airport, bank, office etc. this system is portable, affordable, consumes less power and can made easily available so that the user can use this system whenever and whatever.
