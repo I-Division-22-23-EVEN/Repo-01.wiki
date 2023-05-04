@@ -1,4 +1,4 @@
------------
+
 |S.NO|FUNCTIONS|
 |----|---------|
 | 1 | Machine should display choice |
